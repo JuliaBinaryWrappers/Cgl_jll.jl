@@ -1,11 +1,11 @@
 [[Cgl]]
 arch = "aarch64"
-git-tree-sha1 = "04723f60c7e6d85d638929d2c45cf2144c4bae65"
+git-tree-sha1 = "7ff5931b7c0d1d4a0240d22169d2b0f209ad3002"
 os = "macos"
 
     [[Cgl.download]]
-    sha256 = "6fd0bd3660460b30d52ab6400e7a1e5c3cdb864ba350bae50df2ef0d60dca50a"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.aarch64-apple-darwin.tar.gz"
+    sha256 = "fe99bcab2e6220f38338842648da5c9016edf001ab3b1c15cf0edac547115425"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.aarch64-apple-darwin.tar.gz"
 [[Cgl]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -15,7 +15,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "fd7ca549bcaa957233fbce7941ccc12d33f4d13ab9b225defb2fd84b06417733"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.aarch64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.aarch64-linux-gnu-cxx11.tar.gz"
 [[Cgl]]
 arch = "aarch64"
 cxxstring_abi = "cxx11"
@@ -25,7 +25,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "e3e84b2820348ac9b7872fb3e9a8592037d2735be9271113b2cb545db7f8d6d2"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.aarch64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.aarch64-linux-musl-cxx11.tar.gz"
 [[Cgl]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -36,7 +36,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "dd39b481f742a33705eee0a44f982682a70b4e5aa1af4ba064e7e65541fd6183"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.armv6l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.armv6l-linux-gnueabihf-cxx11.tar.gz"
 [[Cgl]]
 arch = "armv6l"
 call_abi = "eabihf"
@@ -47,7 +47,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "04a6d98e25b1c7c0119b18352b2a02e667c01b8036f058da017e6e4a7aa03b30"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.armv6l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.armv6l-linux-musleabihf-cxx11.tar.gz"
 [[Cgl]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -58,7 +58,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "02dbd582ac289c8b22f661750b9ead74fa524e2995af9f3f8b9bc23c7810840b"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.armv7l-linux-gnueabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.armv7l-linux-gnueabihf-cxx11.tar.gz"
 [[Cgl]]
 arch = "armv7l"
 call_abi = "eabihf"
@@ -69,7 +69,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "6fc98dcd2798d07e1612cedd2fd872ed6b7a9e65e38e87af3bfb346655a519f7"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.armv7l-linux-musleabihf-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.armv7l-linux-musleabihf-cxx11.tar.gz"
 [[Cgl]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -79,7 +79,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "86cf1e9841a55b97726d7a98e17d502e35490cdd36af80191c1573e3f3a451c3"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.i686-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.i686-linux-gnu-cxx11.tar.gz"
 [[Cgl]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -89,7 +89,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "79e8e9c71b003c0d39930bd1254b7559a8ea8fde6f99d7b56c8b802dcd796f77"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.i686-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.i686-linux-musl-cxx11.tar.gz"
 [[Cgl]]
 arch = "i686"
 cxxstring_abi = "cxx11"
@@ -98,7 +98,7 @@ os = "windows"
 
     [[Cgl.download]]
     sha256 = "ca931733b38b0217e24d18d065bc7cc273459bf88e5523e789b684d6c45d9d03"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.i686-w64-mingw32-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.i686-w64-mingw32-cxx11.tar.gz"
 [[Cgl]]
 arch = "powerpc64le"
 cxxstring_abi = "cxx11"
@@ -108,15 +108,25 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "39b1578e11ae00fea52500152f5fbb6901b4167ec1c671919f6e37d4bfbb7943"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.powerpc64le-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.powerpc64le-linux-gnu-cxx11.tar.gz"
+[[Cgl]]
+arch = "riscv64"
+cxxstring_abi = "cxx11"
+git-tree-sha1 = "0c4583252b3f1f88c7a3a066b9916e0fcdedf022"
+libc = "glibc"
+os = "linux"
+
+    [[Cgl.download]]
+    sha256 = "3162401855adc70a43e489ac1b880060e9cf2a3c403d17e691f264548175fd88"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.riscv64-linux-gnu-cxx11.tar.gz"
 [[Cgl]]
 arch = "x86_64"
-git-tree-sha1 = "95c79468618a8c61fec3465c297f021287c93e1e"
+git-tree-sha1 = "3f8f8e0d21c34e93306a0438d764dd75e066a412"
 os = "macos"
 
     [[Cgl.download]]
-    sha256 = "b7af4bd75461c75980af415e1eee0b353a6ebf3e595c956040588596e7a26769"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.x86_64-apple-darwin.tar.gz"
+    sha256 = "3c0ac72bc084d50e31d4dbb6789718f296ac8af6cc5eddf06f0c06c598349640"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.x86_64-apple-darwin.tar.gz"
 [[Cgl]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -126,7 +136,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "4280bfc9dd75dbcdf6d4161050eb0a98712bda1e05c071906b770ad49e273b15"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.x86_64-linux-gnu-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.x86_64-linux-gnu-cxx11.tar.gz"
 [[Cgl]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -136,7 +146,7 @@ os = "linux"
 
     [[Cgl.download]]
     sha256 = "6b8625f08c9264efe6b77a256ef7ed51072fb0a3b4bc69c7fd3be6735576a549"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.x86_64-linux-musl-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.x86_64-linux-musl-cxx11.tar.gz"
 [[Cgl]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -145,4 +155,4 @@ os = "windows"
 
     [[Cgl.download]]
     sha256 = "452835d723adebd372155c3d64b3eb953840da09e9bd043403071a700ce94210"
-    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1000+0/Cgl.v0.6000.1000.x86_64-w64-mingw32-cxx11.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/Cgl_jll.jl/releases/download/Cgl-v0.6000.1001+0/Cgl.v0.6000.1001.x86_64-w64-mingw32-cxx11.tar.gz"
